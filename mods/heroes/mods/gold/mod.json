@@ -6,6 +6,11 @@
 	"contact" : "https://vudachoangan.com",
 	"modType" : "Heroes",
 
+	"conflicts" : [
+		"tears-of-ashan",
+		"hirki-plus-patch.towns.gold specialist halls"
+	],
+
 	"vietnamese" : {
 		"name" : "Vàng",
 		"description" : "Tướng tạo vàng tốt hơn (9 thành trong bản gốc)",

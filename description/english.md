@@ -4,16 +4,16 @@
 - Double Movement doubles land movement; Double Movement: Sea doubles sea movement
 - Long Live Peasant: Peasants have 2 Health and 1–2 damage
 - Witch Huts can teach or improve an eligible skill up to Expert, subject to the skill limit
-- Friendly Creature lets Peasants, Rogues, Enchanters and Sharpshooters support mixing good and neutral alignments. Evil and undead morale penalties still apply
+- Friendly Creature lets Peasants, Rogues, Enchanters and Sharpshooters support mixing various alignments. Undead morale penalties still apply
 - Light increases base hero/town sight radii to 8/10; Lookout Tower raises town sight to 25
-- Dark grants AI heroes and towns a shroud radius of 10 (15 on King). On Knight/Rook/Queen/King the full map is shrouded every 28/21/14/7 days, excluding currently observed tiles. Light and Dark are mutually exclusive
+- Dark grants AI heroes and towns on Pawn/Knight/Rook/Queen/King a shroud radius of 10/11/12/13/15. On Knight/Rook/Queen/King the full map is shrouded every 28/21/14/7 days, excluding currently observed tiles. Light and Dark are mutually exclusive
 
 ## Neutral upgrades
 - Peasant → Rogue; Gold Golem → Diamond Golem; Boar → Nomad (other mods may supply different upgrades)
 - The WoG Soul Eater commander allows Skeleton → Skeleton Warrior
 
 ## Economy and heroes
-- Gold specialists earn 300 gold per day plus 50 per hero level. The ToA compatibility variant starts at 500 gold at level 1, plus 50 per additional level
+- Gold specialists earn 300 gold per day plus 50 per hero level
 - With WoG commanders enabled, Castle/Bulwark commanders generate 1 gem; Fortress 1 sulfur; Inferno/Tower/Cove 250 gold; Rampart/Dungeon/Conflux/Factory 1 wood and 1 ore; Stronghold 1 crystal per day
 - Estates grants 250/500/1000 gold plus 1 wood and 1 ore daily. With the optional mithril module, Scouting grants 1 mithril daily. Mithril uses the resource value defined by the engine/mod, not an ANS-specific price
 
