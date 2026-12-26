@@ -35,7 +35,8 @@
 			"monthPlagueProbability" : 0
 		},
 		"pathfinder" : {
-			"useMonolithOneWayUnique" : true
+			"useMonolithOneWayUnique" : true,
+			"useMonolithOneWayRandom" : true
 		},
 		"spells" : {
 			"dimensionDoorTriggersGuards" : true
@@ -93,6 +94,9 @@
 		"name" : "An's Expansion",
 		"author" : "Vũ Đắc Hoàng Ân",
 		"changelog" : {
+			"3.4.5" : [
+				"Thêm Tối"
+			],
 			"3.4.4" : [
 				"Thêm Tối"
 			],
